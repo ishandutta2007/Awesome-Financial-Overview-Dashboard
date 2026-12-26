@@ -42,65 +42,18 @@ Contributions welcome! Open a PR to add/update entries. Keep descriptions factua
 
 ## SaaS/Hosted Platforms
 
-
-
-- **[Xero Business Overview Dashboard](https://xero.com)**  
-
-  Clean, real-time cloud accounting home cockpit displaying bank account balances, total cash in and out, invoices owed to you, bills to pay, and expense claim summaries at a glance.
-
-
-
-- **[Intuit QuickBooks Online Dashboard](https://intuit.com)**  
-
-  Interactive SMB financial overview screen uniting real-time Profit & Loss charts, expense breakdowns, bank/credit card balances, overdue invoice trackers, and sales funnels.
-
-
-
-- **[Fathom](https://fathomhq.com)**  
-
-  Financial analysis, management reporting, cash-flow forecasting, and multi-entity consolidation platform integrating natively with Xero, QuickBooks, MYOB, and Excel spreadsheets.
-
-
-
-- **[Klipfolio (Klips & PowerMetrics)](https://klipfolio.com)**  
-
-  Cloud business dashboard and KPI metric tracking platform connecting accounting, payment, CRM, and spreadsheet sources into live executive scorecards and TV wallboards.
-
-
-
-- **[Geckoboard](https://geckoboard.com)**  
-
-  Real-time KPI dashboard and TV wallboard platform designed for broadcasting live revenue, cash-flow, Stripe payment, and operational health metrics across office screens and Slack.
-
-
-
-- **[Databox](https://databox.com)**  
-
-  Mobile-first business analytics and KPI dashboard software aggregating QuickBooks, Xero, Stripe, HubSpot, and Google Analytics into unified executive scorecards and goal trackers.
-
-
-
-- **[Spotlight Reporting](https://spotlightreporting.com)**  
-
-  Cloud financial reporting, multi-entity consolidation, and three-way forecasting suite built for CFOs and accounting firms using Xero, QuickBooks, Sage, and custom KPI scorecards.
-
-
-
-- **[Syft Analytics (by Xero)](https://syftanalytics.com)**  
-
-  Interactive financial health, multi-currency consolidation, and benchmarking platform transforming Xero, QuickBooks, and Sage ledger data into visual scorecards and cash-flow monitors.
-
-
-
-- **[Jirav](https://jirav.com)**  
-
-  All-in-one FP&A and financial dashboard software uniting driver-based financial modeling, workforce planning, three-statement forecasting, and executive KPI scorecards.
-
-
-
-- **[FreshBooks Dashboard](https://freshbooks.com)**  
-
-  Intuitive small-business financial overview dashboard displaying outstanding revenue, total profit, unbilled hours, expense spending, and cash-flow health in clean visual charts.
+| Product | Description | Starting Pricing | Free Tier / Trial Limits | Company Size (Revenue / Valuation) |
+| :--- | :--- | :--- | :--- | :--- |
+| **[Intuit QuickBooks Online Dashboard](https://intuit.com)** | Interactive SMB financial overview screen uniting real-time Profit & Loss charts, expense breakdowns, bank/credit card balances, overdue invoice trackers, and sales funnels. | $20/mo (Solopreneur) / $38/mo (Simple Start) | Free tier ($0/mo): 1 user, 1 bank account, 2 custom invoices/mo, 2 manual receipts, 3 basic reports; 30-day free trial on paid plans (credit card required) | ~$70B+ market cap; $21.45B FY26 revenue (NASDAQ: INTU) |
+| **[Xero Business Overview Dashboard](https://xero.com)** | Clean, real-time cloud accounting home cockpit displaying bank account balances, total cash in and out, invoices owed to you, bills to pay, and expense claim summaries at a glance. | $27/mo (Early) / $59/mo (Growing) | 30-day free trial (full access; account becomes read-only after trial without paid plan) | ~$9.5B market cap; ~$1.9B TTM revenue (ASX: XRO) |
+| **[FreshBooks Dashboard](https://freshbooks.com)** | Intuitive small-business financial overview dashboard displaying outstanding revenue, total profit, unbilled hours, expense spending, and cash-flow health in clean visual charts. | $23/mo (Lite) / $43/mo (Plus) | 30-day free trial (full access, no credit card required; Lite plan capped at 5 billable clients) | $1B+ valuation; ~$75M–$80M+ est. ARR |
+| **[Databox](https://databox.com)** | Mobile-first business analytics and KPI dashboard software aggregating QuickBooks, Xero, Stripe, HubSpot, and Google Analytics into unified executive scorecards and goal trackers. | $71/mo billed annually (Analyst, 5 data sources) | Free tier ($0/mo): 1 user, 3 data sources, 1 dashboard, 10 custom metrics, daily sync (11-month history), 50 AI credits/mo | ~$168M est. valuation; ~$25M–$27M est. ARR |
+| **[Jirav](https://jirav.com)** | All-in-one FP&A and financial dashboard software uniting driver-based financial modeling, workforce planning, three-statement forecasting, and executive KPI scorecards. | $50/mo (Controller Essentials, wholesale) / ~$10,000+/yr (direct SMB) | No free tier or free trial (paid plan or scheduled demo required; Essentials capped at 1-year forecast) | ~$128M valuation; ~$10M–$11M est. ARR |
+| **[Syft Analytics (by Xero)](https://syftanalytics.com)** | Interactive financial health, multi-currency consolidation, and benchmarking platform transforming Xero, QuickBooks, and Sage ledger data into visual scorecards and cash-flow monitors. | $23/mo (Essential) / $47/mo (Plus) | 14-day free trial (full access to dashboards, forecasts & consolidations; multi-entity & historical depth restricted on entry tiers) | $70M acquisition by Xero (2024) |
+| **[Klipfolio (Klips & PowerMetrics)](https://klipfolio.com)** | Cloud business dashboard and KPI metric tracking platform connecting accounting, payment, CRM, and spreadsheet sources into live executive scorecards and TV wallboards. | $18/user/mo (PowerMetrics) / $120/mo billed annually (Klips Base, 3 dashboards) | 14-day free trial (Klips) / 30-day free trial (PowerMetrics, no credit card required) | ~$14M–$15.5M est. ARR ($16.7M total funding) |
+| **[Geckoboard](https://geckoboard.com)** | Real-time KPI dashboard and TV wallboard platform designed for broadcasting live revenue, cash-flow, Stripe payment, and operational health metrics across office screens and Slack. | $60/mo (Essentials, 1–2 dashboards, 1 editor) | 14-day free trial (full access to 90+ integrations, no credit card required) | ~$3.5M–$5M+ est. ARR ($4M total funding) |
+| **[Fathom](https://fathomhq.com)** | Financial analysis, management reporting, cash-flow forecasting, and multi-entity consolidation platform integrating natively with Xero, QuickBooks, MYOB, and Excel spreadsheets. | $59/mo (Pro Starter, 1 company) / $67/mo (Portfolio, up to 100 companies) | 14-day free trial (full access with own company data) | Undisclosed (privately held, Australia) |
+| **[Spotlight Reporting](https://spotlightreporting.com)** | Cloud financial reporting, multi-entity consolidation, and three-way forecasting suite built for CFOs and accounting firms using Xero, QuickBooks, Sage, and custom KPI scorecards. | $75/mo (Business, 1 org) / $349/mo (Advisor Starter, up to 10 orgs) | 14-day free trial (full access, no credit card required) | Undisclosed (privately held, New Zealand) |
 
 
 
