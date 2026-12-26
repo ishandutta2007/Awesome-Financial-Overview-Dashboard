@@ -56,81 +56,81 @@ The global **financial analytics** market is estimated at **$13.8B–$17.9B in 2
 
 ## 🔓 Open-Source GitHub Projects
 
-*Sorted by GitHub Stars (descending).*
+*Sorted by GitHub_Stars (descending).*
 
-- **[n8n (`n8n-io/n8n`)](https://github.com/n8n-io/n8n)** [![GitHub Stars](https://img.shields.io/github/stars/n8n-io/n8n?style=social&color=white)](https://github.com/n8n-io/n8n/stargazers)  
+- **[n8n (`n8n-io/n8n`)](https://github.com/n8n-io/n8n)** [![GitHub_Stars](https://img.shields.io/github/stars/n8n-io/n8n?style=social&color=white)](https://github.com/n8n-io/n8n/stargazers)  
   Self-hostable workflow automation engine sending daily/weekly cash-balance digests, runway warnings, overdue invoice alerts, and KPI snapshots into Slack, Mattermost, or email.
 
-- **[Grafana (`grafana/grafana`)](https://github.com/grafana/grafana)** [![GitHub Stars](https://img.shields.io/github/stars/grafana/grafana?style=social&color=white)](https://github.com/grafana/grafana/stargazers)  
+- **[Grafana (`grafana/grafana`)](https://github.com/grafana/grafana)** [![GitHub_Stars](https://img.shields.io/github/stars/grafana/grafana?style=social&color=white)](https://github.com/grafana/grafana/stargazers)  
   Industry-leading open-source observability and real-time KPI/TV wallboard platform capable of visualizing live Stripe revenue, cash-flow time series, and SQL/API financial metrics.
 
-- **[Apache Superset (`apache/superset`)](https://github.com/apache/superset)** [![GitHub Stars](https://img.shields.io/github/stars/apache/superset?style=social&color=white)](https://github.com/apache/superset/stargazers)  
+- **[Apache Superset (`apache/superset`)](https://github.com/apache/superset)** [![GitHub_Stars](https://img.shields.io/github/stars/apache/superset?style=social&color=white)](https://github.com/apache/superset/stargazers)  
   Enterprise-grade open-source Business Intelligence and data visualization platform offering 40+ chart types, SQL Lab, RBAC/row-level security, and high-concurrency executive dashboards.
 
-- **[Apache ECharts (`apache/echarts`)](https://github.com/apache/echarts)** [![GitHub Stars](https://img.shields.io/github/stars/apache/echarts?style=social&color=white)](https://github.com/apache/echarts/stargazers)  
+- **[Apache ECharts (`apache/echarts`)](https://github.com/apache/echarts)** [![GitHub_Stars](https://img.shields.io/github/stars/apache/echarts?style=social&color=white)](https://github.com/apache/echarts/stargazers)  
   Powerful open-source JavaScript visualization library ideal for building custom interactive P&L waterfalls, cash-flow area charts, and executive financial cockpits.
 
-- **[Odoo Community Edition (`odoo/odoo`)](https://github.com/odoo/odoo)** [![GitHub Stars](https://img.shields.io/github/stars/odoo/odoo?style=social&color=white)](https://github.com/odoo/odoo/stargazers)  
+- **[Odoo Community Edition (`odoo/odoo`)](https://github.com/odoo/odoo)** [![GitHub_Stars](https://img.shields.io/github/stars/odoo/odoo?style=social&color=white)](https://github.com/odoo/odoo/stargazers)  
   Modular open-source business suite uniting double-entry accounting, bank/cash journal cards, aged receivables, and interactive spreadsheet KPI dashboards linked directly to live ledgers.
 
-- **[Maybe Finance (`maybe-finance/maybe`)](https://github.com/maybe-finance/maybe)** [![GitHub Stars](https://img.shields.io/github/stars/maybe-finance/maybe?style=social&color=white)](https://github.com/maybe-finance/maybe/stargazers)  
+- **[Maybe Finance (`maybe-finance/maybe`)](https://github.com/maybe-finance/maybe)** [![GitHub_Stars](https://img.shields.io/github/stars/maybe-finance/maybe?style=social&color=white)](https://github.com/maybe-finance/maybe/stargazers)  
   Modern, sleek open-source wealth and financial overview OS built with Ruby on Rails offering unified multi-account balance tracking, cash-flow analytics, and asset/liability visualizations.
 
-- **[Metabase (`metabase/metabase`)](https://github.com/metabase/metabase)** [![GitHub Stars](https://img.shields.io/github/stars/metabase/metabase?style=social&color=white)](https://github.com/metabase/metabase/stargazers)  
+- **[Metabase (`metabase/metabase`)](https://github.com/metabase/metabase)** [![GitHub_Stars](https://img.shields.io/github/stars/metabase/metabase?style=social&color=white)](https://github.com/metabase/metabase/stargazers)  
   Flagship user-friendly open-source BI and financial dashboard platform enabling founders and finance teams to build interactive cash-flow, P&L, and invoice-aging scorecards with scheduled Slack/email digests.
 
-- **[DuckDB (`duckdb/duckdb`)](https://github.com/duckdb/duckdb)** [![GitHub Stars](https://img.shields.io/github/stars/duckdb/duckdb?style=social&color=white)](https://github.com/duckdb/duckdb/stargazers)  
+- **[DuckDB (`duckdb/duckdb`)](https://github.com/duckdb/duckdb)** [![GitHub_Stars](https://img.shields.io/github/stars/duckdb/duckdb?style=social&color=white)](https://github.com/duckdb/duckdb/stargazers)  
   High-performance in-process analytical SQL database engine powering fast local and embedded financial aggregations, cash runway calculations, and cohort retention models.
 
-- **[ERPNext (`frappe/erpnext`)](https://github.com/frappe/erpnext)** [![GitHub Stars](https://img.shields.io/github/stars/frappe/erpnext?style=social&color=white)](https://github.com/frappe/erpnext/stargazers)  
+- **[ERPNext (`frappe/erpnext`)](https://github.com/frappe/erpnext)** [![GitHub_Stars](https://img.shields.io/github/stars/frappe/erpnext?style=social&color=white)](https://github.com/frappe/erpnext/stargazers)  
   Comprehensive 100% open-source enterprise ERP featuring built-in Accounting overview workspaces, Profit & Loss, Balance Sheet, Cash Flow, Accounts Receivable/Payable aging, and budget-vs-actual charts.
 
-- **[Appsmith (`appsmithorg/appsmith`)](https://github.com/appsmithorg/appsmith)** [![GitHub Stars](https://img.shields.io/github/stars/appsmithorg/appsmith?style=social&color=white)](https://github.com/appsmithorg/appsmith/stargazers)  
+- **[Appsmith (`appsmithorg/appsmith`)](https://github.com/appsmithorg/appsmith)** [![GitHub_Stars](https://img.shields.io/github/stars/appsmithorg/appsmith?style=social&color=white)](https://github.com/appsmithorg/appsmith/stargazers)  
   Open-source low-code internal tool builder for rapidly assembling custom CFO cockpits, invoice approval workflows, and live PostgreSQL/Stripe financial dashboards.
 
-- **[Actual Budget (`actualbudget/actual`)](https://github.com/actualbudget/actual)** [![GitHub Stars](https://img.shields.io/github/stars/actualbudget/actual?style=social&color=white)](https://github.com/actualbudget/actual/stargazers)  
+- **[Actual Budget (`actualbudget/actual`)](https://github.com/actualbudget/actual)** [![GitHub_Stars](https://img.shields.io/github/stars/actualbudget/actual?style=social&color=white)](https://github.com/actualbudget/actual/stargazers)  
   Local-first, privacy-focused open-source budgeting and cash-flow engine providing net-worth tracking, category burn charts, and account reconciliation.
 
-- **[Redash (`getredash/redash`)](https://github.com/getredash/redash)** [![GitHub Stars](https://img.shields.io/github/stars/getredash/redash?style=social&color=white)](https://github.com/getredash/redash/stargazers)  
+- **[Redash (`getredash/redash`)](https://github.com/getredash/redash)** [![GitHub_Stars](https://img.shields.io/github/stars/getredash/redash?style=social&color=white)](https://github.com/getredash/redash/stargazers)  
   Battle-tested open-source SQL query and dashboarding tool connecting to 50+ databases and APIs with parameterized financial KPIs, threshold alerts, and wallboard sharing.
 
-- **[Firefly III (`firefly-iii/firefly-iii`)](https://github.com/firefly-iii/firefly-iii)** [![GitHub Stars](https://img.shields.io/github/stars/firefly-iii/firefly-iii?style=social&color=white)](https://github.com/firefly-iii/firefly-iii/stargazers)  
+- **[Firefly III (`firefly-iii/firefly-iii`)](https://github.com/firefly-iii/firefly-iii)** [![GitHub_Stars](https://img.shields.io/github/stars/firefly-iii/firefly-iii?style=social&color=white)](https://github.com/firefly-iii/firefly-iii/stargazers)  
   Self-hosted open-source personal and small-business financial manager with double-entry bookkeeping, multi-currency reporting, and cash-flow overview charts.
 
-- **[Airbyte (`airbytehq/airbyte`)](https://github.com/airbytehq/airbyte)** [![GitHub Stars](https://img.shields.io/github/stars/airbytehq/airbyte?style=social&color=white)](https://github.com/airbytehq/airbyte/stargazers)  
+- **[Airbyte (`airbytehq/airbyte`)](https://github.com/airbytehq/airbyte)** [![GitHub_Stars](https://img.shields.io/github/stars/airbytehq/airbyte?style=social&color=white)](https://github.com/airbytehq/airbyte/stargazers)  
   Leading open-source ELT data integration platform automatically syncing Xero, QuickBooks, Stripe, Razorpay, Shopify, and PostgreSQL accounting records into dashboard warehouses.
 
-- **[Cube (`cube-js/cube`)](https://github.com/cube-js/cube)** [![GitHub Stars](https://img.shields.io/github/stars/cube-js/cube?style=social&color=white)](https://github.com/cube-js/cube/stargazers)  
+- **[Cube (`cube-js/cube`)](https://github.com/cube-js/cube)** [![GitHub_Stars](https://img.shields.io/github/stars/cube-js/cube?style=social&color=white)](https://github.com/cube-js/cube/stargazers)  
   Leading open-source universal semantic layer providing centralized financial KPI definitions, pre-aggregations, row-level security, and SQL/REST/GraphQL APIs for custom financial dashboards.
 
-- **[dbt Core (`dbt-labs/dbt-core`)](https://github.com/dbt-labs/dbt-core)** [![GitHub Stars](https://img.shields.io/github/stars/dbt-labs/dbt-core?style=social&color=white)](https://github.com/dbt-labs/dbt-core/stargazers)  
+- **[dbt Core (`dbt-labs/dbt-core`)](https://github.com/dbt-labs/dbt-core)** [![GitHub_Stars](https://img.shields.io/github/stars/dbt-labs/dbt-core?style=social&color=white)](https://github.com/dbt-labs/dbt-core/stargazers)  
   Industry-standard open-source SQL transformation framework for modeling governed financial metrics such as ARR, net burn, debtor days (DSO), and gross margin.
 
-- **[Grist (`gristlabs/grist-core`)](https://github.com/gristlabs/grist-core)** [![GitHub Stars](https://img.shields.io/github/stars/gristlabs/grist-core?style=social&color=white)](https://github.com/gristlabs/grist-core/stargazers)  
+- **[Grist (`gristlabs/grist-core`)](https://github.com/gristlabs/grist-core)** [![GitHub_Stars](https://img.shields.io/github/stars/gristlabs/grist-core?style=social&color=white)](https://github.com/gristlabs/grist-core/stargazers)  
   Modern open-source relational spreadsheet-database hybrid combining Excel-compatible and Python formulas, scenario modeling tables, and dynamic financial overview dashboards.
 
-- **[Akaunting (`akaunting/akaunting`)](https://github.com/akaunting/akaunting)** [![GitHub Stars](https://img.shields.io/github/stars/akaunting/akaunting?style=social&color=white)](https://github.com/akaunting/akaunting/stargazers)  
+- **[Akaunting (`akaunting/akaunting`)](https://github.com/akaunting/akaunting)** [![GitHub_Stars](https://img.shields.io/github/stars/akaunting/akaunting?style=social&color=white)](https://github.com/akaunting/akaunting/stargazers)  
   Modern, self-hosted open-source accounting suite built with Laravel and Vue.js featuring a Xero-style Financial Overview cockpit with cash flow, income vs. expenses, profit/loss, and bank balances.
 
-- **[Evidence (`evidence-dev/evidence`)](https://github.com/evidence-dev/evidence)** [![GitHub Stars](https://img.shields.io/github/stars/evidence-dev/evidence?style=social&color=white)](https://github.com/evidence-dev/evidence/stargazers)  
+- **[Evidence (`evidence-dev/evidence`)](https://github.com/evidence-dev/evidence)** [![GitHub_Stars](https://img.shields.io/github/stars/evidence-dev/evidence?style=social&color=white)](https://github.com/evidence-dev/evidence/stargazers)  
   Innovative open-source Business Intelligence-as-Code framework building interactive, audit-ready financial overview scorecards and board packs using Markdown and SQL over DuckDB/PostgreSQL.
 
-- **[Lightdash (`lightdash/lightdash`)](https://github.com/lightdash/lightdash)** [![GitHub Stars](https://img.shields.io/github/stars/lightdash/lightdash?style=social&color=white)](https://github.com/lightdash/lightdash/stargazers)  
+- **[Lightdash (`lightdash/lightdash`)](https://github.com/lightdash/lightdash)** [![GitHub_Stars](https://img.shields.io/github/stars/lightdash/lightdash?style=social&color=white)](https://github.com/lightdash/lightdash/stargazers)  
   Modern open-source Looker alternative built natively on `dbt`—exposing governed `dbt` semantic financial metrics (ARR, Gross Margin, Burn Rate, Working Capital) as self-service dashboards.
 
-- **[dlt (`dlt-hub/dlt`)](https://github.com/dlt-hub/dlt)** [![GitHub Stars](https://img.shields.io/github/stars/dlt-hub/dlt?style=social&color=white)](https://github.com/dlt-hub/dlt/stargazers)  
+- **[dlt (`dlt-hub/dlt`)](https://github.com/dlt-hub/dlt)** [![GitHub_Stars](https://img.shields.io/github/stars/dlt-hub/dlt?style=social&color=white)](https://github.com/dlt-hub/dlt/stargazers)  
   Python-first open-source data load tool for lightweight, code-defined pipelines ingesting Stripe, Xero, and banking APIs into DuckDB or Postgres for financial dashboards.
 
-- **[Bigcapital (`bigcapitalhq/bigcapital`)](https://github.com/bigcapitalhq/bigcapital)** [![GitHub Stars](https://img.shields.io/github/stars/bigcapitalhq/bigcapital?style=social&color=white)](https://github.com/bigcapitalhq/bigcapital/stargazers)  
+- **[Bigcapital (`bigcapitalhq/bigcapital`)](https://github.com/bigcapitalhq/bigcapital)** [![GitHub_Stars](https://img.shields.io/github/stars/bigcapitalhq/bigcapital?style=social&color=white)](https://github.com/bigcapitalhq/bigcapital/stargazers)  
   Fast, modern open-source financial accounting platform built with TypeScript, Node.js, and React providing real-time cash-flow overview widgets, P&L snapshots, and double-entry ledgers.
 
-- **[Vizro (`mckinsey/vizro`)](https://github.com/mckinsey/vizro)** [![GitHub Stars](https://img.shields.io/github/stars/mckinsey/vizro?style=social&color=white)](https://github.com/mckinsey/vizro/stargazers)  
+- **[Vizro (`mckinsey/vizro`)](https://github.com/mckinsey/vizro)** [![GitHub_Stars](https://img.shields.io/github/stars/mckinsey/vizro?style=social&color=white)](https://github.com/mckinsey/vizro/stargazers)  
   Open-source low-code Python toolkit developed by McKinsey for rapidly assembling modular, executive-grade Plotly/Dash financial overview applications with minimal boilerplate.
 
-- **[Tremor (`tremorlabs/tremor`)](https://github.com/tremorlabs/tremor)** [![GitHub Stars](https://img.shields.io/github/stars/tremorlabs/tremor?style=social&color=white)](https://github.com/tremorlabs/tremor/stargazers)  
+- **[Tremor (`tremorlabs/tremor`)](https://github.com/tremorlabs/tremor)** [![GitHub_Stars](https://img.shields.io/github/stars/tremorlabs/tremor?style=social&color=white)](https://github.com/tremorlabs/tremor/stargazers)  
   Popular open-source React component library engineered specifically for building sleek, Tailwind-styled financial KPI cards, area/bar charts, sparklines, and executive overview screens.
 
-- **[Frappe Insights (`frappe/insights`)](https://github.com/frappe/insights)** [![GitHub Stars](https://img.shields.io/github/stars/frappe/insights?style=social&color=white)](https://github.com/frappe/insights/stargazers)  
+- **[Frappe Insights (`frappe/insights`)](https://github.com/frappe/insights)** [![GitHub_Stars](https://img.shields.io/github/stars/frappe/insights?style=social&color=white)](https://github.com/frappe/insights/stargazers)  
   Modern open-source BI and visual query builder pairing natively with `ERPNext` and SQL databases to build drill-down P&L, cash runway, aging receivable/payable, and margin dashboards.
 
 ---
@@ -141,7 +141,7 @@ Contributions are welcome! Please open a Pull Request or Issue to add or update 
 - Keep descriptions factual and concise.
 - Link to official websites or GitHub repositories.
 - For SaaS entries, include specific starting pricing, free tier/trial limits, and company size.
-- For Open-Source entries, include the GitHub star badge linking to `/stargazers` and keep the list sorted by stars descending.
+- For Open-Source entries, include the GitHub Stars_Badge linking to `/stargazers` and keep the list sorted by GitHub_Stars descending.
 
 ---
 
@@ -164,4 +164,4 @@ If you found this curated list helpful:
 
 ## ⚖️ Disclaimer
 
-Pricing, free tier limits, company valuations, and GitHub star counts are based on publicly available information as of December 2026 and are subject to change. Always verify current terms on each vendor's official website.
+Pricing, free tier limits, company valuations, and GitHub Stars_Counts are based on publicly available information as of December 2026 and are subject to change. Always verify current terms on each vendor's official website.
